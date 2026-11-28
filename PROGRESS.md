@@ -259,7 +259,7 @@
   - Excel report: "Download Excel" on the batch page gives a two-sheet .xlsx (Day by day; Students with days practised, streak, quiet, weeks completed, latest mood and reflection).
   - Reflection: on a ticked day the student can choose a mood (calm, joyful, grateful, restless, tired) and write one line; only the student, their teacher and admins see it (checkins' own rules); the roster shows the latest one.
   - Tests: 151 unit tests (reminder languages and evening rule, Excel file); verify.sql 162 PASS twice (10 new).
-- Claude Code subagents (29-Nov-2026, PR #28, tooling only, no app change): eight Mission Control v1.1 agents in `.claude/agents/` (builder, reviewer, visual-reviewer, security-reviewer, ux-designer, devops-engineer, technical-writer, ai-engineer). Write-capable agents stop on `main` and commit only their own files by path; reviewers are read-only by instruction.
+- Claude Code subagents (29-Nov-2026, PR #28, tooling only, no app change): eight Mission Control v1.1 agents in `.claude/agents/` (builder, reviewer, visual-reviewer, security-reviewer, ux-designer, devops-engineer, technical-writer, ai-engineer). Write-capable agents stop on `main` and commit only their own files by path; reviewers are held read-only by a hook (`.claude/hooks/readonly-guard.mjs`).
 
 ## Next
 - Phase 22 live set-up: run `phase22_engagement.sql` (after phase 21), re-run the seed and verify; redeploy `send-reminders`.
