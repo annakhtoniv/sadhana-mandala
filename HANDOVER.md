@@ -58,6 +58,7 @@ React 18 + TypeScript + Tailwind 3 + Vite 6 + vite-plugin-pwa; Supabase JS v2; l
 - The PM's Supabase sidebar runs SQL in the dashboard's SQL editor (its direct connection timed out); it confirms the destructive-operation warning after checking it only comes from drop-and-recreate lines.
 - UX feedback arrives as PDF reports ("... UX Validation Report", screenshot-based). Check each finding against the code and data first: several were sample data or misreadings (e.g. "Cancelled" meant the viewer's own place). Give the PM the list, then build.
 - WhatsApp updates to Shubham Ji: see section 9. Style: "🙏 Jai Gurudev Shubham Ji", numbered bold sections with an emoji, bullets, short lines, "sample data" note, ask for feedback.
+- Claude Code subagents (Mission Control v1.1, 29-Nov-2026) live in `.claude/agents/`; this repo's copy wins over any global one. They read this file and PROGRESS.md as rules. Write-capable agents stop on `main` and commit only their own files by path; the lead pushes and opens the PR. The three reviewers are also held read-only by a hook (`.claude/hooks/readonly-guard.mjs`, wired in their frontmatter; Claude Code reads it when a session starts).
 
 ## 6. Local testing setup (rebuild if the container is new; scripts live in the session scratchpad, not the repo)
 
